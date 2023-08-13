@@ -1,4 +1,5 @@
-# Set(): sA Set in Python programming is an unordered collection data type that is iterable, mutable and has no duplicate elements. In python sers are written in curly brackets{}
+# Set(): A Set in Python programming is an unordered collection data type that is iterable,
+# mutable and has no duplicate elements. In python set are written in curly brackets{}
 # set is mutable(changeable)
 
 
@@ -56,12 +57,15 @@
 # print(myset)
 
 # Ex 8: Joining 2 sets-  union()
-set1={"a","b","c"}
-set2={1,2,3}
+# set1={"a","b","c"}
+# set2={1,2,3}
 # set3=set1.union(set2)
 # print(set3)     #{1, 2, 3, 'a', 'c', 'b'}
 
 # update():
-set1.update(set2)
-print(set1)     #{1, 'b', 2, 3, 'c', 'a'}
+# set1.update(set2)
+# print(set1)     #{1, 'b', 2, 3, 'c', 'a'}
 
+## a =[1,1,2,3,4,3,4,3,2,1,5,5,3,5,3,2,4,4,2,4] remove repeated value from list
+a =[1,1,2,3,4,3,4,3,2,1,5,5,3,5,3,2,4,4,2,4]
+print(set(a))       #{1, 2, 3, 4, 5}    # set returns only unique values

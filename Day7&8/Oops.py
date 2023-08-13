@@ -108,9 +108,9 @@
 #     def method2(self,x,y):
 #         return (x+y)
 #
-# object1=Myclass()       #his is constructor...(Invoke costructor automatically, No need call method# )
+# object1=Myclass()       #his is constructor...(Invoke constructor automatically, No need call method# )
 #
-# object1.Method()     #this is method...(method we can call explicitely by using object.)
+# object1.Method()     #this is method...(method we can call explicitly by using object.)
 #
 # print(object1.method2(10,20))   #30
 
@@ -147,7 +147,7 @@
 
 
 # Ex 10: As constructor does not print, we need method to print(ex 9)
-# to avoid method, we con also use constructor to print(__str__) but it only accept strint datatype value.
+# to avoid method, we con also use constructor to print(__str__) but it only accepts strint datatype value.
 #create employee class(Emp) inside create constructor which accept 3 parameter(Id, name, salary)
 # and create methode(display()) which print id, name, salary
 

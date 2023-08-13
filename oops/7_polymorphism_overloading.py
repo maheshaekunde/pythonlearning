@@ -1,4 +1,5 @@
-'''overloadin: giving same function in single class'''
+'''overloading: giving same function/method in single class'''
+'''Two or more methods have the same name but different numbers of parameters or different types of parameters, or both. T'''
 
 class A:
     a = 9

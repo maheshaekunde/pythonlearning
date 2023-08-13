@@ -37,7 +37,8 @@
 # c = a+b
 # print(c)
 #
-# In Python2, any number with leading 0 is interpreted as an octal number. So, variable a points to 65(Equalent in Decimal) then the variable c will be pointing to the value 67 i.e 65+2. In Python3, a=0101 (Doesn’t support syntax)
+# In Python2, any number with leading 0 is interpreted as an octal number. So, variable a points to 65(Equalent in Decimal)
+# then the variable c will be pointing to the value 67 i.e 65+2. In Python3, a=0101 (Doesn’t support syntax)
 
 
 
@@ -103,7 +104,8 @@ Example: UserNames
 # 18) What happens in the background when you run a Python file?
 '''
 When we run a .py file, it undergoes two phases. In the first phase it checks the syntax
-in the second phase it compiles to bytecode (.pyc file is generated) using Python virtual machine, loads the bytecode into memory and runs.'''
+in the second phase it compiles to bytecode (.pyc file is generated) using Python virtual machine, 
+loads the bytecode into memory and runs.'''
 
 
 # 19) What is a module in Python?
@@ -119,7 +121,7 @@ Example: import sys #here sys is a predefined Python module'''
 # 22) What is List in Python?
 '''The List is one of the built-in data structures in Python. 
 Lists are used to store an ordered collection of items, which can be of different type.
-List is mutable
+List is mutable/changeable
 Elements in a list are separated by a comma and enclosed in square brackets. 
 Examples of List are: 
 A = [1,2,3,4] 
@@ -147,10 +149,10 @@ Based on these properties one can decide what to choose in their programming con
 When the value passed to the index operator is greater than the actual size of the tuple or list,
 Index Out of Range error is thrown by Python.'''
 
-# lst=[2,3,4,5]   #index start from 0
+# lst=[20,30,40,50]   #index start from 0
 # print(lst[4])   #IndexError: list index out of range
 
-# tpl=(4,5,6,7)
+# tpl=(40,50,60,70)
 # print(tpl[5])   #IndexError: tuple index out of range
 
 # 26) What is slice notation in Python to access elements in an iterator?
@@ -191,7 +193,7 @@ Whereas append() takes a value and adds to the list as a 'single' object.'''
 # a=[1,2,3,4]   #list
 # b=[5,6,7,8]
 # # a.append(b)
-# # print(a)        #[1, 2, 3, 4, [5, 6, 7, 8]]  , [5,6,7,8] considered as single object.
+# # print(a)        #[1, 2, 3, 4, [5, 6, 7, 8]]        [5,6,7,8] considered as single object.
 #
 # a.extend(b)
 # print(a)        #[1, 2, 3, 4, 5, 6, 7, 8]  adding single single element.
@@ -204,11 +206,11 @@ mychar = 'S' # a character
 name1 = str() # this will create empty string object 
 name2 = str("newstring") # string object containing 'newstring'''
 
-#========Strings are mutable=========================
+#========Strings are mutable/changeable=========================
 # str1="wel"
 # str2="come"
 # str3=str1+str2
-# print(str3)     #welcome
+# print(str3)     #welcome: this is known as concatinations
 
 #========== + and * with string========================
 # str1="wel"
@@ -225,7 +227,7 @@ name2 = str("newstring") # string object containing 'newstring'''
 # print(str[1:-3])    #elc
 # print(str[::-1])    #emoclew(reverse)
 
-#=============String Functions in Python==========
+#============= String Functions in Python ==========
 # print(len("mahesh"))    #6
 # print(max("mahesh"))    #s
 # print(min("mahesh"))    #a
@@ -240,7 +242,9 @@ name2 = str("newstring") # string object containing 'newstring'''
 #==============Strings comparison================
 # a=50
 # b=100
-#
+
+# Relational operation.
+
 # print(a==b) #False
 # print(a>b)  #False
 # print(a<b)  #True
@@ -290,7 +294,7 @@ Keys are unique, and values are accessed using keys. Here are a few examples of 
 # print(type(a))  #<class 'dict'>
 # print(a["name"])    #john
 # print(a["job"])     #QA
-#
+
 # ## adding key and value
 # a["city"]="pune"
 # print(a)    #{'name': 'john', 'job': 'QA', 'company': 'TCS', 'salary': '60000', 'city': 'pune'}
@@ -364,7 +368,8 @@ ValueError: When an expected value is not given- if you are expecting 4 elements
 NameError: When trying to access a variable or a function that is not defined. 
 IOError: When trying to access a file that does not exist. 
 IndexError: Accessing an invalid index of a sequence will throw an IndexError. 
-KeyError: When an invalid key is used to access a value in the dictionary.'''
+KeyError: When an invalid key is used to access a value in the dictionary.
+'''
 
 # 38) How Python supports encapsulation with respect to functions?
 '''
@@ -376,13 +381,13 @@ This is how Python supports encapsulation with respect to functions.
 # 39) What are the built-in type does python provides?
 '''
 There are mutable and Immutable types of Pythons built in types. 
-Mutable(Changable) built-in types:
-List 
-Sets 
-Dictionaries 
-Immutable(Non-changable) built-in types:
+#Mutable(Changable) built-in types:
+List (orederd,[], mutable)
+Sets (Unordered,{}, Unique reflect)
+Dictionaries(key and value pair, saperated by : )
+#Immutable(Non-changable) built-in types:
 Strings 
-Tuples
+Tuples(nonchaneable,ordered,())
 Numbers
 '''
 
@@ -395,7 +400,7 @@ The folder of Python program is a package of modules. A package can have modules
 
 # 41) Explain how can you generate random numbers in Python?
 # import random
-# print(random.random())
+# print(random.random())  #only genarates number between 0 and 1
 
 
 # 43) How to connect to the Microsoft Excel and read write data in to excel using python script?
@@ -425,7 +430,7 @@ tuple-tuple is immutable, is faster than list,()'''
 
 # 45). Explain Inheritance in Python with an example.
 '''Inheritance allows one class to gain all members(attribute and methods) from other class.
-Inheritance provide code reusability, make it easier to create and maintain the application.
+Inheritance provide code reuseability, make it easier to create and maintain the application.
 the class from which we are inheriting is called super class. or parent class.
 the class which inherited is called as derived class or child class.
 1. Single Inheritance:- where derived class(child class) occured from the member of super class(parent class).

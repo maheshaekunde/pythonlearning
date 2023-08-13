@@ -11,7 +11,7 @@ A function can return data as a result.
 In Python a function is defined using the def keyword
 
 #Calling a Function:
-To call a function, use the function name followed by parenthesis
+To call a function, use the function name followed by parenthesis()
 
 
 # Global and Local variables:

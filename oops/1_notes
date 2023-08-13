@@ -1,0 +1,37 @@
+# Objects:= Objects are representation of real word entities in python programming.
+--------
+Real world entities: Anything that you see in this real worlds, eg- loptop, table, building, door etc.
+
+To create object we need class.
+what is class: it is template/blueprint/factory.
+
+
+# Inheritance: One class acquire the properties of another class.
+-----------
+1. Single inheritance
+2. Multi-level inheritance
+3. Hierarchy inheritance
+4. Multiple inheritance
+
+
+
+# Polymorphism:
+-------------
+The word "polymorphism" means "many forms"
+In programming it refers to methods/functions/operators with the same name that can be executed on many objects or classes.
+
+
+Encapsulation:
+--------------
+Encapsulation is one of the fundamental concepts in object-oriented programming (OOP).
+It describes the idea of wrapping data and the methods that work on data within one unit.
+This puts restrictions on accessing variables and methods directly and can prevent the accidental modification of data.
+To prevent accidental change, an object’s variable can only be changed by an object’s method.
+Those types of variables are known as private variables.
+
+
+Abstraction:
+------------
+Abstraction means partial implementation.
+the process of hiding the real implementation of an application from the user and emphasizing only on usage of it.
+Basically, Abstraction focuses on hiding the internal implementations of a process or method from the user.

@@ -34,7 +34,7 @@
 # if "apple" in mylist:
 #     print("apple is available")
 # else:
-#     print("apple is not avaiable")
+#     print("apple is not available")
 
 # ex 6: List length
 # mylist=["apple","banana","cherry","orange","kiwi","mango","melon"]
@@ -51,7 +51,7 @@
 # ex 8: Remove item from list: pop(), del(keyword), clear()
 mylist=["apple","banana","cherry","orange","kiwi","mango","melon"]
 
-# mylist.pop(3) # item will be remove according to index
+# mylist.pop(3)       # item will be remove according to index
 # print(mylist)       #['apple', 'banana', 'cherry', 'kiwi', 'mango', 'melon'
 
 # del mylist[2]
@@ -71,7 +71,7 @@ mylist=["apple","banana","cherry","orange","kiwi","mango","melon"]
 # mylist1=mylist.copy()
 # print(mylist1)   #['apple', 'banana', 'cherry', 'orange', 'kiwi', 'mango', 'melon']
 
-# ex 11: Joing of list
+# ex 11: Joinng of list
 mylist1 = ["apple", "banana", "cherry"]
 mylist2 = ["orange","kiwi","mango","melon"]
 
@@ -86,3 +86,22 @@ mylist2 = ["orange","kiwi","mango","melon"]
 # By using extend() function:
 # mylist1.extend(mylist2)
 # print(mylist1)      #['apple', 'banana', 'cherry', 'orange', 'kiwi', 'mango', 'melon']
+
+## printing first letter of strings
+# a = ["mahesh","ramesh","suresh","mayur","mangesh"]
+# for i in a:
+#     print(i[0])
+
+# print string values which starts with "m"
+# a = ["mahesh","ramesh","suresh","mayur","mangesh"]
+#
+# for i in a:
+#     if i[0]=="m":
+#         print(i)
+
+
+# print string values which ends with "h"
+a = ["mahesh", "ramesh", "suresh", "mayur", "mangesh"]
+for i in a:
+    if i[-1]=='h':
+        print(i)

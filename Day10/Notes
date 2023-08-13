@@ -1,4 +1,4 @@
-Exception Handling:
+Exception Handling: Exceptions are run time errors.
 --------------------
        Exception is an event which will cause program termination.
        exception is not error, its syntax issue
@@ -6,8 +6,8 @@ Exception Handling:
 
 To handle exception we have 3 statement:
 1) try
-2) except: excutes only when exception occured
-3) else: execute if exception is not occured.
+2) except: executes only when exception occurred
+3) else: execute if exception is not occurred.
 4) finally: with or without exception, it will execute.
 
 

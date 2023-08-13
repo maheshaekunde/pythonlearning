@@ -7,10 +7,23 @@ Keywords: Reserved words in python
 # 3. memory allocated when the values are stored in variables
 # 4. every variable must have some type
 
+type of variables:
+Certainly, here are the types of variables in Python in a single line:
+1. Integer (int)
+2. Floating-Point (float)
+3. String (str)
+4. Boolean (bool)
+5. List
+6. Tuple
+7. Dictionary (dict)
+8. Set
+9. NoneType (None)
+10. Custom Classes
+
 Data types:
 python is dynamically type programming languages.
 1. No need to tell which data type
-3.txt type: str
+3. txt type: str
 4. numerica types: int, float(Decimal)
 5. Sequence types: list, tuple
 6. Mapping type: dict

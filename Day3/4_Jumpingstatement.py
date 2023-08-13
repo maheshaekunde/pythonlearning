@@ -12,10 +12,8 @@
 #         continue
 #     print(i)
 
-# whene i is 3,5,7 skip
+# when i is 3,5,7 skip
 for i in range(1,11):
     if i==3 or 5 or 7:
         continue
-
-        
 print("done!!")

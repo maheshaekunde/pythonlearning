@@ -12,3 +12,46 @@ Control statements are used to control the flow of the execution of the loop bas
 1) Conditional statements: if    if,else    elif
 2) Looping statements: while    for
 3) Jumping statements: break    continue
+
+Feature    	                for loop	                         while loop
+Number of iterations	    Known	                             Unknown
+Syntax	                    for item in sequence:	             while condition:
+Example	                    for i in range(10):	                 while i < 10:
+When to use	                When the number of                 	 When the number of
+                            iterations is known                  iterations is not known
+
+------------------------------------------------------------------------------------------------
+A jump statement in Python is a statement that transfers the control of execution to a different part of the program.
+There are three types of jump statements in Python:
+
+Break statement: The break statement terminates the current loop
+and resumes execution at the statement immediately following the loop.
+For example, the following code will print the numbers from 0 to 5,
+but will only print 0 to 4 because the break statement will terminate the loop when i is equal to 5:
+
+for i in range(6):
+  if i == 5:
+    break
+  print(i)
+
+
+Continue statement: The continue statement skips the remaining statements in the current iteration of the loop
+and resumes execution at the next iteration.
+
+For example, the following code will print the numbers from 0 to 5,
+but will skip 2 and 4 because the continue statement will skip those numbers:
+
+for i in range(6):
+  if i == 2 or i == 4:
+    continue
+  print(i)
+
+Pass statement: The pass statement does nothing. It is often used as a placeholder for code that will be added later.
+
+For example, the following code is a for loop that is currently empty. The pass statement tells the Python interpreter to do nothing for now, but that code can be added to the loop later:
+
+for i in range(10):
+  pass
+
+Jump statements can be used to control the flow of a program and to make it more efficient.
+They can be used to skip over unnecessary code, to terminate loops prematurely, or to perform other tasks.

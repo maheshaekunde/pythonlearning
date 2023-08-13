@@ -1,6 +1,6 @@
 # SLicing oparator:
 # strating index is 0
-# ending index is from back and is 1
+# ending index is from back and is -1
 
 # exp1:
 # str="welcome"
@@ -95,7 +95,7 @@ s="welcome"
 #
 # for i in s:
 #     rev_s=i+rev_s
-# print(rev_s)
+# print(rev_s)  #emoclew
 
 
 # method 2:

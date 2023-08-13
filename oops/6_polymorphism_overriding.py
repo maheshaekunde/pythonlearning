@@ -1,4 +1,4 @@
-'''overriding'''
+'''overriding: When you have two methods with the same name that each perform different tasks. '''
 class A:
     a = 9
     def sample_a(self):

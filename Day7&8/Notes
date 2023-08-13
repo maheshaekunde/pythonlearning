@@ -16,7 +16,7 @@ john,scott etc>> object(physical entities)
 Animal>> class(Logical entities)
 Dog,hours, elephant>> Object(Physical entities)
 
-Class: It is collection of variables(attributes) and methods(behavior).
+* Class: It is collection of variables(attributes) and methods(behavior).
 -----
 A class is blue print.(logical entities)
 Does not occupy space in the memory.
@@ -68,14 +68,15 @@ Objectives of Inheritance:
 
 Types of Inheritance:
 ---------------------
-1) Single Inheritance
-2) Multi level Inheritance
-3) Heirarchy Inheritance
-4) Multiple Inheritance
+1) Single Inheritance > single parent, single child.
+2) Multi level Inheritance > series of parent child.
+3) Hierarchy Inheritance > single parent multiple child.
+4) Multiple Inheritance > multiple parents single child.
 
 
 ################### Polymorphism ######################
 shape--> circle, rectangle,square...
+poly=many, morphism= forms,    polymorphism= many forms.
 Polymorphism defines the ability to take different forms.
 Polymorphism in Python allows us to define methods in the child class with the same name as defined in their parent class.
 

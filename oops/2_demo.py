@@ -1,11 +1,11 @@
 class Car:
     wheel = 4   #class variable
     def __init__(self,company,model,color,milage,price):    #constructor: to intialize class variable without calling method.
-        self.company=company    #creating class variable into constructor
+        self.company=company    #creating class variable inside constructor
         self.model=model
         self.color=color
         self.milage=milage
-        self.price=milage
+        self.price=price
 
     def start_car(self):
         print("car from company " +self.company+" having model "+self.model+" has started")
