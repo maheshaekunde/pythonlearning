@@ -1,5 +1,5 @@
-# Concatenation
 # Concatenation: obtaining a new string that contains both of the original strings
+# addition of two strings.
 
 print(10+10)        #20 valid
 print(10.5 + 12.0)  #22.5 valid

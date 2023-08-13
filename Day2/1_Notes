@@ -1,10 +1,10 @@
 Operators:a symbol which will perform an operation between 2 or more variables
-1. Arithmetic: addition, substraction, multiplecation
-2. Relational: compaire some values
-3. Logical: compaire boolean values
+1. Arithmetic: addition, substraction, multiplication
+2. Relational: compare some values
+3. Logical: compare boolean values
 
 
-# Concatenation: obtaining a new string that contains both of the original strings
+# Concatenation: obtaining a new string that contains both of the original strings(addition of two string)
 
 # Control Statements:In Python, Loops are used to iterate repeatedly over a block of code.
 In order to change the way a loop is executed from its usual behavior, control statements are used.

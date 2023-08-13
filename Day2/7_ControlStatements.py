@@ -58,6 +58,7 @@
 
 
 #################### elif ################
+# The elif statement allows you to check multiple expressions for TRUE and execute a block of code as soon as one of the conditions evaluates to TRUE.
 
 # weeknum=int(input("Enter the Week number:"))
 #
@@ -138,9 +139,16 @@ else:
 
 #For Example: You have written an exam for a total score of 100 and if your score is above or equal to 60 then you will be considered as PASS in the exam.
 
-marks=int(input("Enter Your Marks:"))
+# marks=int(input("Enter Your Marks:"))
+#
+# if marks>= 60:
+#     print("You are pass!!")
+# else:
+#     print("You are failed!!")
 
-if marks>= 60:
-    print("You are pass!!")
-else:
-    print("You are failed!!")
+def myfun():
+    a = 10
+    print(a)
+    def myfunc():
+        b= 20
+

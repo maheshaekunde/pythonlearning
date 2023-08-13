@@ -5,5 +5,5 @@ print(b)
 
 
 del a       #to delete a varible
-print(a)
+
 

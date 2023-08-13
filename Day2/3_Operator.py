@@ -6,7 +6,7 @@
 # print(a-b)      #substration    3
 # print(a/b)      #division   2.5
 # print(a//b)     #return quotient value 2
-# print(a%b)      # retun remider     1
+# print(a%b)      # return reminder     1
 # print(a**b)     # exponent  25
 
 #Relational operator/comparision        >, <, >=,>= ,!=, ==
