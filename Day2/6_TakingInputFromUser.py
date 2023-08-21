@@ -4,7 +4,7 @@
 # print(num1+num2)        #100200 due to consider as string
 
 
-############ Converting in int ####################
+############ Converting in int ####################(typing casting)
 # num1=int(input("Enter first number:"))       #this will converted in integer
 # num2=int(input("Enter second number:"))
 #
