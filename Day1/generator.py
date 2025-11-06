@@ -1,5 +1,5 @@
-# generator is type of function. which returns generator object in iterations.
-# yeild can use multiple times
+# Generator is type of function. which returns generator object in iterations.
+# yield can use multiple times
 # whenever u call next yield value of next comes
 
 
@@ -20,16 +20,31 @@
 
 # for continues yield values
 
-def sampl_gen(x):
-    i = 1
-    while i<=x:
-        yield i
-        i=i+1
+# def sampl_gen(x):
+#     i = 1
+#     while i<=x:
+#         yield i
+#         i=i+1
+#
+# obj=sampl_gen(5)
+# print(next(obj))    #1
+# print(next(obj))    #2
+# print(next(obj))    #3
+# print(next(obj))    #4
+# print(next(obj))    #5
+# print(next(obj))    #error:StopIteration
+# print(next(obj))
 
-obj=sampl_gen(5)
-print(next(obj))    #1
-print(next(obj))    #2
-print(next(obj))    #3
-print(next(obj))    #4
-print(next(obj))    #5
-print(next(obj))    #error:StopIteration
+
+# Here's a generator that generates Fibonacci numbers:
+# def fibonocci_generator():
+#     a,b=0,1
+#     while True:
+#         yield a
+#         a,b=b,a+b
+#
+# gen=fibonocci_generator()
+#
+# for i in range(10):
+#     print(next(gen))
+

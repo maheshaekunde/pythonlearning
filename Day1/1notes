@@ -1,5 +1,11 @@
 Keywords: Reserved words in python
 
+What is python :Python is an interpreted, object-oriented, high-level programming language with dynamic semantics.
+why python is dynamic : Python is dynamically typed, which means that variable types are determined and
+                        checked at runtime rather than during compilation. In dynamically typed languages like Python,
+                        you don't need to explicitly declare the variable type before using it.
+why python is interpreted: Python is an interpreted language, which means the source code of a Python program is
+                           converted into bytecode that is then executed by the Python virtual machine.
 
 # Variables
 # 1. A variable is nothing but a reserved memory location to store values
@@ -29,6 +35,3 @@ python is dynamically type programming languages.
 6. Mapping type: dict
 7. Set type: set
 8. Boolean type: bool
-
-
-

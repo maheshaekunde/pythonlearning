@@ -1,13 +1,13 @@
 # Set(): A Set in Python programming is an unordered collection data type that is iterable,
-# mutable and has no duplicate elements. In python set are written in curly brackets{}
-# set is mutable(changeable)
+# mutable and has no duplicate elements. In a python set are written in curly brackets{}
+# a set is mutable(changeable)
 
 
 # ex 1: creating set
 # myset1={"apple","banana","cherry"}
-# print(myset1)        #{'banana', 'apple', 'cherry'}  is unordered
+# print(myset1)        #{'banana', 'apple', 'cherry'} is unordered
 
-# ex 2: accessing items from set.
+# ex 2: accessing items from a set.
 # mylist={"apple","banana","cherry"}
 # for i in mylist:
 #     print(i)
@@ -43,7 +43,8 @@
 # myset.discard("cherry")
 # print(myset)
 
-# difference between remove and discard is if we try to delete the item which is not available, remove will through error
+# difference between remove and discard is if we try to delete the item which is not available,
+#   remove will through error
 # but discard will not through any error.
 
 

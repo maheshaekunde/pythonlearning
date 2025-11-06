@@ -1,2 +1,3 @@
-def sample_gen():
-  yie
+str="welcome"
+
+print(str[2 : 5])

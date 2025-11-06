@@ -1,6 +1,6 @@
 # Objects:= Objects are representation of real word entities in python programming.
 --------
-Real world entities: Anything that you see in this real worlds, eg- loptop, table, building, door etc.
+Real world entities: Anything that you see in this real worlds, eg- laptop, table, building, door etc.
 
 To create object we need class.
 what is class: it is template/blueprint/factory.

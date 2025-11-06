@@ -1,0 +1,197 @@
+Decorators in Python are a powerful and flexible way to modify or enhance the behavior of functions
+or classes without permanently altering their source code.
+They are implemented using the `@` symbol and are a form of **syntactic sugar** for higher-order functions.
+
+---
+
+### **1. What is a Decorator?**
+A decorator is a function that takes another function (or class) as an argument and returns a new function (or class)
+that usually extends or modifies the behavior of the original.
+This allows you to "wrap" functionality around a function or class.
+
+### **Key Takeaways**
+- Decorators are functions that wrap other functions or classes.
+- They allow you to add functionality without modifying the original code.
+- Use `*args` and `**kwargs` in the wrapper to handle functions with varying arguments.
+- Decorators can take arguments via a factory pattern.
+- Multiple decorators are applied from bottom to top.
+
+Decorators are a cornerstone of Python's design, enabling clean, reusable, and modular code.
+---
+
+### **2. Syntax**
+The `@decorator` syntax is used to apply a decorator to a function or class. For example:
+
+```python
+@decorator
+def my_function():
+    pass
+```
+
+This is equivalent to:
+
+```python
+def my_function():
+    pass
+
+my_function = decorator(my_function)
+```
+
+---
+
+### **3. How Decorators Work**
+Decorators leverage Python's ability to treat functions as first-class citizens
+(i.e., functions can be passed around and manipulated like variables). Here's a simple example:
+
+```python
+def my_decorator(func):
+    def wrapper():
+        print("Before function call")
+        func()
+        print("After function call")
+    return wrapper
+
+@my_decorator
+def say_hello():
+    print("Hello")
+
+say_hello()
+```
+
+**Output:**
+```
+Before function call
+Hello
+After function call
+```
+
+Here, `my_decorator` is a function that takes `say_hello` as an argument and returns a `wrapper` function that adds behavior before and after calling `say_hello`.
+
+---
+
+### **4. Decorators with Arguments**
+If a decorator needs to accept arguments, you need a **decorator factory** that returns the actual decorator:
+
+```python
+def repeat(num_times):
+    def decorator(func):
+        def wrapper(*args, **kwargs):
+            for _ in range(num_times):
+                result = func(*args, **kwargs)
+            return result
+        return wrapper
+    return decorator
+
+@repeat(3)
+def say_hello():
+    print("Hello")
+
+say_hello()
+```
+
+**Output:**
+```
+Hello
+Hello
+Hello
+```
+
+---
+
+### **5. Multiple Decorators**
+Multiple decorators can be applied to a single function. They are applied **from bottom to top** in the code:
+
+```python
+def d1(func):
+    def wrapper():
+        print("d1 before")
+        func()
+        print("d1 after")
+    return wrapper
+
+def d2(func):
+    def wrapper():
+        print("d2 before")
+        func()
+        print("d2 after")
+    return wrapper
+
+@d1
+@d2
+def f():
+    print("f")
+
+f()
+```
+
+**Output:**
+```
+d1 before
+d2 before
+f
+d2 after
+d1 after
+```
+
+---
+
+### **6. Practical Use Cases**
+Decorators are commonly used for:
+- **Logging**: Track when functions are called.
+- **Timing**: Measure execution time.
+- **Access Control**: Restrict access to functions.
+- **Caching**: Store results of expensive function calls.
+- **Validation**: Check input parameters.
+
+Example: A logging decorator:
+
+```python
+def log(func):
+    def wrapper(*args, **kwargs):
+        print(f"Calling {func.__name__} with args {args}, {kwargs}")
+        result = func(*args, **kwargs)
+        print(f"{func.__name__} returned {result}")
+        return result
+    return wrapper
+
+@log
+def add(a, b):
+    return a + b
+
+add(3, 4)
+```
+
+**Output:**
+```
+Calling add with args (3, 4), {}
+add returned 7
+```
+
+---
+
+### **7. Class Decorators**
+Decorators can also modify classes. A class decorator is a function that takes a class and returns a modified class:
+
+```python
+def my_class_decorator(cls):
+    cls.new_attribute = "Added by decorator"
+    return cls
+
+@my_class_decorator
+class MyClass:
+    pass
+
+print(MyClass.new_attribute)  # Output: "Added by decorator"
+```
+
+---
+
+### **8. Built-in Decorators**
+Python provides built-in decorators like:
+- `@property`: Converts a method to a property.
+- `@staticmethod`: Defines a static method.
+- `@classmethod`: Defines a class method.
+- `@abstractmethod`: Declares an abstract method in a class.
+
+---
+

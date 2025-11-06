@@ -1,4 +1,16 @@
-# # ex 1:
+# Exception Handling: Exceptions are run time errors.
+# --------------------
+#        Exception is an event which will cause program termination.
+#        exception is not error, its syntax issue
+#        when wrong input is given exception comes in picture.
+#
+# To handle exception we have 3 statement:
+# 1) try
+# 2) except: executes only when exception occurred
+# 3) else: execute if exception is not occurred.
+# 4) finally: with or without exception, it will execute.
+
+# # ex 1: #NameError exceptions:
 # print("this is starting point of program..")
 # print("this is starting point of program..")
 # print("this is starting point of program..")
@@ -21,7 +33,7 @@
 # print("this is end of the program..")
 
 
-# ex 3:
+# ex 3:ZeroDivisionError exceptions
 # print("this is starting point of program..")
 # print("program is progress..")
 # print(10/0)     #ZeroDivisionError: division by zero

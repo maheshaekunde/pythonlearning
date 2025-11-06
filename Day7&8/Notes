@@ -1,20 +1,22 @@
-Oops(Object Oriented Programming Concepts):
+Oopc(Object Oriented Programming Concepts):
 -------------------------------------------
-In Python, object-oriented Programming (OOPs) is a programming paradigm that uses objects and classes in programming.
-It aims to implement real-world entities like inheritance, polymorphisms, encapsulation, etc. in the programming
+In Python, object-oriented Programming (OOPc) is a programming paradigm that uses objects and classes in programming.
+It aims to implement real-world entities like inheritance, polymorphisms, encapsulation,abstraction etc. in the programming
 
-This are oops:
+This are oopc:
 class
 object
 inheritance
 polymorphism
+abstraction
+encapsulation
 
 
 Employee>> class (logical entities)
 john,scott etc>> object(physical entities)
 
 Animal>> class(Logical entities)
-Dog,hours, elephant>> Object(Physical entities)
+Dog,horse, elephant>> Object(Physical entities)
 
 * Class: It is collection of variables(attributes) and methods(behavior).
 -----
@@ -25,7 +27,6 @@ Does not occupy space in the memory.
 * Object: It is an instance of class.(Physical entities)
 -------
 Occupy certain memory.
-
 For one class,we can create multiple objects.
 Object are independent.
 
@@ -33,7 +34,7 @@ Object are independent.
 * Function Vs Method:
 -------------------
 Function: We can create outside the class.
-Method: We can create inside the class.
+Method: We can create inside the class. this are the function which are created under class.
 
 # 2 types of methods we can define within the class:
 1. Instance Method(we can call only through object)
@@ -56,7 +57,7 @@ Constructor: constructor name is fixed:
 ############# Inheritance ###################
 * Inheritance:
 --------------
-Aquiring all the attributes(variable) and behaviour(method) from one class to another class.
+Acquiring all the attributes(variable) and behaviour(method) from one class to another class.
 
 class A    ----> variables a,b,c     methode m1()  m2() ----> A is parent of B class(baseclass/superclass)
 class B(A) ----> variables x,y,z     methode m3()       ----> B is child(derived class/subclass) of A class
@@ -78,6 +79,7 @@ Types of Inheritance:
 shape--> circle, rectangle,square...
 poly=many, morphism= forms,    polymorphism= many forms.
 Polymorphism defines the ability to take different forms.
-Polymorphism in Python allows us to define methods in the child class with the same name as defined in their parent class.
+Polymorphism in Python allows us to define methods in the child class with the same name as
+    defined in their parent class.
 
 Polymorphism we can implement using overloading concept.

@@ -1,3 +1,14 @@
+# * Class: It is collection of variables(attributes) and methods(behavior).
+# -----
+# A class is blue print.(logical entities)
+# Does not occupy space in the memory.
+
+# * Object: It is an instance of class.(Physical entities)
+# -------
+# Occupy certain memory.
+# For one class,we can create multiple objects.
+# Object are independent.
+
 # ex 1: Instance method(we can call only through object)
 # class Myclass:
 #     def myfun(self):        #FUNCTION inside class is known as method.
@@ -16,27 +27,29 @@
 # # calling methods with argument.
 # mc.argument("scott")        #scott
 
+# Instance methode we can call through object only.
 
 # Ex 2:
 # class Myclass:
 #     def method1(self):
 #         print('This is instance method')
 #
-#     @staticmethod   # annotation(comman for every object)
+#     @staticmethod   # annotation(common for every object)
 #     def method2(self,num):
 #         print(self,num)
 #
-# # Instance methode we can call through object only.
 # # Static methode we can call through class itself and also by object by giving self and other arguments.
-# #menas 'self' is also act as parameter.
+# #means 'self' is also act as parameter.
 #
 # # instance method
 # mc=Myclass()        #object
 # mc.method1()
-#
+# we can not call method by Myclass.method1()- this will give error
+
+
 # # Static method
 # mc.method2(100,200)     #100 200
-#
+# calling static method through direct class
 # Myclass.method2(10,20)      #10 20
 
 
@@ -52,7 +65,6 @@
 # mc=Myclass()
 # mc.add()        #30
 # mc.multi()      #200
-
 
 # Ex 4: global,class,local variable.
 # i,j=15,25                   # i, j are Global variable.
@@ -72,8 +84,8 @@
 # # 40 global variables
 
 # Ex 5: global,class,local variable with same variables.
-# a,b=15,25                   # i, j are Global variable.
-#
+# a,b=15,25                   # a, b are Global variable.
+# 
 # class Myclass:
 #     a,b=10,20               # a, b are Class variables.
 #     def addi(self,a,b):     # Method
@@ -99,7 +111,13 @@
 # object2.display("scott")
 
 # Ex 7:Constructor example:
-# class Myclass():
+# what is constructor :it is a special class method for creating and initializing an object instance at that class.
+# A constructor is a special method in Python that runs automatically when you create an object of a class.
+# It helps set up things for the object, like giving it some starting values.
+#
+# In Python, the constructor method is called __init__().
+#
+# class Myclass:
 #     def __init__(self):     # constructor.
 #         print("this is constructor...")
 #     def Method(self):       # Method
@@ -108,7 +126,7 @@
 #     def method2(self,x,y):
 #         return (x+y)
 #
-# object1=Myclass()       #his is constructor...(Invoke constructor automatically, No need call method# )
+# object1=Myclass()       #this is constructor...(Invoke constructor automatically, No need call method# )
 #
 # object1.Method()     #this is method...(method we can call explicitly by using object.)
 #
@@ -118,9 +136,10 @@
 # Ex 8:
 # class Myclass:
 #     name="john"     #class variable.
+
 #     def __init__(self,name):
 #         print(name)         # accessing local variable
-#         print(self.name)    # accessing class variable
+#         print(self.name)    # accessing class variable in constructor.
 #
 # object=Myclass("david")     #passing parameter in constructor.
 # print(object)
@@ -132,10 +151,11 @@
 # and create methode(display()) which print id, name, salary
 
 # class Emp():
-#     def __init__(self,id,name,salary):
-#         self.id=id      #creating class variable inside method(constructor)
-#         self.name=name   #creating class variable inside method(constructor)
-#         self.salary=salary   #creating class variable inside method(constructor)
+#     def __init__(self,empid,empname,empsalary):
+#         self.id=empid      #creating class variable inside method(constructor) here self.id is class variable
+#         self.name=empname   #creating class variable inside method(constructor) here self.name is class variable
+#         self.salary=empsalary   #creating class variable inside method(constructor) here self.salary is class variable
+#         print(self.id, self.name, self.sal)  # we can print but can not return(it should be return none.)
 #     def display(self):
 #         print(self.id,self.name,self.salary)
 #
@@ -146,18 +166,20 @@
 # object2.display()       #102 scott 60000
 
 
-# Ex 10: As constructor does not print, we need method to print(ex 9)
+# Ex 10: As constructor can print but does not return, we need method to print(ex 9)
 # to avoid method, we con also use constructor to print(__str__) but it only accepts strint datatype value.
-#create employee class(Emp) inside create constructor which accept 3 parameter(Id, name, salary)
+# create employee class(Emp) inside create constructor which accept 3 parameter(Id, name, salary)
 # and create methode(display()) which print id, name, salary
 
-class Emp():    #class
-    def __init__(self,id,name,salary):      #constructor.
-        self.id=id                          # creating class variable inside constructor by self argument
-        self.name=name
-        self.salary=salary
-    def __str__(self):              # creating constructor to print string(return)
-        return(self.name)
+class Emp():  # class
+    def __init__(self, id, name, salary):  # constructor.
+        self.id = id  # creating class variable inside constructor by self argument
+        self.name = name
+        self.salary = salary
 
-obj=Emp(101,"john",50000)
-print(obj)      #john
+    def __str__(self):  # creating constructor to print string(return)
+        return (self.name)
+
+
+obj = Emp(101, "john", 50000)
+print(obj)  # john

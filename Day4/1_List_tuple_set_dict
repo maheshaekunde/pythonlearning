@@ -1,0 +1,73 @@
+
+### **1. List**
+- **Definition**: An **ordered**, **mutable** collection of items (can contain duplicates).
+- **Syntax**: `[ ]`
+  Example: `fruits = ["apple", "banana", "cherry"]`
+- **Key Features**:
+  - Ordered (items have a specific sequence).
+  - Mutable (you can add/remove/change items).
+  - Allows duplicate values.
+- **Common Operations**:
+  ```python
+  fruits.append("orange")       # Add an item
+  fruits[1] = "blueberry"        # Change an item
+  print(fruits[0])               # Access by index
+  ```
+
+---
+
+### **2. Tuple**
+- **Definition**: An **ordered**, **immutable** collection of items (cannot be changed after creation).
+- **Syntax**: `( )`
+  Example: `coordinates = (10, 20)`
+- **Key Features**:
+  - Ordered (items have a specific sequence).
+  - Immutable (cannot modify after creation).
+  - Allows duplicate values.
+- **Common Operations**:
+  ```python
+  print(coordinates[0])          # Access by index
+  x, y = coordinates             # Unpack tuple
+  ```
+
+---
+
+### **3. Set**
+- **Definition**: An **unordered**, **mutable** collection of **unique** items (no duplicates).
+- **Syntax**: `{ }`
+  Example: `numbers = {1, 2, 3}`
+- **Key Features**:
+  - Unordered (items have no fixed position).
+  - Mutable (you can add/remove items).
+  - No duplicates allowed.
+- **Common Operations**:
+  ```python
+  numbers.add(4)                 # Add an item
+  numbers.remove(2)              # Remove an item
+  print(numbers)                 # Output order may vary
+  ```
+
+---
+
+### **4. Dictionary**
+- **Definition**: An **unordered** (in Python 3.7+ it’s ordered) collection of **key-value pairs**.
+- **Syntax**: `{key: value}`
+  Example: `person = {"name": "Alice", "age": 30}`
+- **Key Features**:
+  - Keys must be unique and immutable (e.g., strings, numbers).
+  - Values can be any type.
+  - Ordered in Python 3.7+.
+- **Common Operations**:
+  ```python
+  person["age"] = 31             # Update a value
+  person["city"] = "New York"    # Add a new key-value
+  print(person.get("name"))    # Access by key
+  ```
+
+---
+
+### **When to Use Each**:
+- Use a **list** for ordered, mutable collections (e.g., a shopping list).
+- Use a **tuple** for fixed data (e.g., coordinates or constants).
+- Use a **set** for unique items (e.g., removing duplicates).
+- Use a **dictionary** for key-value mappings (e.g., storing user data).

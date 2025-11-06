@@ -1,7 +1,7 @@
 # ex 1:
-# global_variable=20
+# global_variable=20  #Variables which are declared outside function
 # def func():
-#     local_var=10
+#     local_var=10   # variables which are declared inside the function
 #     print(local_var)
 #     print(global_variable)
 #
@@ -14,6 +14,7 @@
 #     print(local_var)
 #
 # func()      #10
+# print(global_variable)  #20 -- this will print variable which is outside the function.
 
 
 # ex 3:
@@ -24,6 +25,7 @@
 #     print(xy)
 #
 # func()      #100
+# print(xy)     # 100       #if we print global variable then it will consider local variable as global variable.
 
 
 # ex 4:
@@ -35,6 +37,7 @@
 #     print(gv)
 #
 # func()      #100
+# print(gv)  # 200
 
 
 # ex 5:
@@ -55,6 +58,3 @@
 #
 # cool()      #100
 # print(x)        #100
-
-
-# ex 7:

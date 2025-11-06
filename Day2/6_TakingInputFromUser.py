@@ -5,7 +5,7 @@
 
 
 ############ Converting in int ####################(typing casting)
-# num1=int(input("Enter first number:"))       #this will converted in integer
+# num1=int(input("Enter first number:"))       #this will convert in integer
 # num2=int(input("Enter second number:"))
 #
 # print(num1+num2)        #300

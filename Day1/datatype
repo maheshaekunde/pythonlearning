@@ -1,0 +1,148 @@
+### **Data Types in Python**
+Python is a **dynamically typed** language, meaning you don’t need to declare the data type of a variable explicitly. Python automatically assigns the type based on the value. Here are the **built-in data types** in Python:
+
+---
+
+### **1. Numeric Types**
+Used to represent numbers.
+- **`int`**: Integers (whole numbers).
+  ```python
+  x = 10
+  print(type(x))  # <class 'int'>
+  ```
+- **`float`**: Floating-point numbers (decimal numbers).
+  ```python
+  y = 3.14
+  print(type(y))  # <class 'float'>
+  ```
+- **`complex`**: Complex numbers (e.g., `a + bj`).
+  ```python
+  z = 2 + 3j
+  print(type(z))  # <class 'complex'>
+  ```
+
+---
+
+### **2. Sequence Types**
+Ordered collections of items.
+- **`str`**: Strings (text).
+  ```python
+  name = "Alice"
+  print(type(name))  # <class 'str'>
+  ```
+- **`list`**: Ordered, mutable (changeable), allows duplicates.
+  ```python
+  fruits = ["apple", "banana", "cherry"]
+  print(type(fruits))  # <class 'list'>
+  ```
+- **`tuple`**: Ordered, immutable (unchangeable).
+  ```python
+  coordinates = (10, 20)
+  print(type(coordinates))  # <class 'tuple'>
+  ```
+- **`range`**: Sequence of numbers (used in loops).
+  ```python
+  numbers = range(5)  # 0 to 4
+  print(type(numbers))  # <class 'range'>
+  ```
+
+---
+
+### **3. Mapping Type**
+- **`dict`**: Key-value pairs.
+  ```python
+  person = {"name": "John", "age": 30}
+  print(type(person))  # <class 'dict'>
+  ```
+
+---
+
+### **4. Set Types**
+Unordered collections of unique elements.
+- **`set`**: Mutable.
+  ```python
+  unique_numbers = {1, 2, 3}
+  print(type(unique_numbers))  # <class 'set'>
+  ```
+- **`frozenset`**: Immutable version of `set`.
+  ```python
+  frozen = frozenset({1, 2, 3})
+  print(type(frozen))  # <class 'frozenset'>
+  ```
+
+---
+
+### **5. Boolean Type**
+Represents `True` or `False`.
+```python
+is_valid = True
+print(type(is_valid))  # <class 'bool'>
+```
+
+---
+
+### **6. Binary Types**
+For handling binary data.
+- **`bytes`**: Immutable sequence of bytes.
+  ```python
+  data = b"Hello"
+  print(type(data))  # <class 'bytes'>
+  ```
+- **`bytearray`**: Mutable sequence of bytes.
+  ```python
+  arr = bytearray(b"Hello")
+  print(type(arr))  # <class 'bytearray'>
+  ```
+- **`memoryview`**: Memory view of a byte-like object.
+
+---
+
+### **7. None Type**
+Represents the absence of a value.
+```python
+nothing = None
+print(type(nothing))  # <class 'NoneType'>
+```
+
+---
+
+### **Key Notes**
+1. **Mutability**:
+   - **Mutable**: `list`, `dict`, `set`, `bytearray` (can be modified after creation).
+   - **Immutable**: `int`, `float`, `str`, `tuple`, `frozenset`, `bytes` (cannot be modified).
+
+2. **Dynamic Typing**:
+   Variables can change types during runtime:
+   ```python
+   x = 5       # int
+   x = "Hello" # str
+   ```
+
+3. **Type Checking**:
+   Use `type()` to check the data type:
+   ```python
+   print(type(3.14))  # <class 'float'>
+   ```
+
+4. **Type Conversion**:
+   Convert between types using built-in functions:
+   ```python
+   num = int("123")  # str → int
+   text = str(456)   # int → str
+   ```
+
+---
+
+### **Example Summary**
+| Data Type | Example              | Mutable? |
+|-----------|----------------------|----------|
+| `int`     | `x = 10`             | ❌       |
+| `float`   | `y = 3.14`           | ❌       |
+| `str`     | `name = "Alice"`    | ❌       |
+| `list`    | `fruits = [...]`    | ✅       |
+| `tuple`   | `coords = (10, 20)`  | ❌       |
+| `dict`    | `person = {...}`     | ✅       |
+| `set`     | `unique = {1, 2}`    | ✅       |
+| `bool`    | `valid = True`       | ❌       |
+
+Let me know if you need further clarification! 😊

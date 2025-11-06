@@ -1,10 +1,10 @@
 # Dictionaries are used to store data values in key:value pairs.
-# A dictionary is a collection which is unordered, changeable and do not allow duplicates.
+# A dictionary is a collection that is unordered, changeable and do not allow duplicate Keys.
 #As of Python version 3.7, dictionaries are ordered. In Python 3.6 and earlier, dictionaries are unordered.
 
 # product(key) : 100 (value)
 
-# value can be duplicate but key can not duplicate.
+# value can be duplicate but key cannot duplicate.
 
 # ex 1:
 # mydic={101:"x",102:"y",103:"z"}
@@ -134,3 +134,39 @@
 
 # mydic1=mydic.copy()
 # print(mydic1)       #{'brand': 'hyndai', 'model': 'i10', 'year': 2010}
+
+
+
+# converting list into dictionary:
+
+# my_list=[('a',1),('b',2),('c',3)]
+#
+# my_dict= dict(my_list)
+# print(my_dict)  #{'a': 1, 'b': 2, 'c': 3}
+
+
+# my_list = ["apple", "banana", "cherry"]
+# mydict = {item:0 for item in my_list}
+# print(mydict)   # {'apple': 0, 'banana': 0, 'cherry': 0}
+
+
+# keys = ["name","age","city"]
+# values = ["Alice",30,"New York"]
+#
+# my_dict = dict(zip(keys, values))
+# print(my_dict)  #{'name': 'Alice', 'age': 30, 'city': 'New York'}
+
+
+
+#my_list = ['a','b','c']
+# my_dict = {}
+#
+# for i in my_list:
+#     if i == 'a':
+#         my_dict[i] = '1'
+#     elif i == 'b':
+#         my_dict[i] = '2'
+#     else:
+#         my_dict[i] = '3'
+#
+# print(my_dict)  #{'a': '1', 'b': '2', 'c': '3'}

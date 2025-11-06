@@ -4,7 +4,7 @@
 
 
 
-#########################OR #######################
+######################### OR #######################
 name,age,sal="john",30,5000.0
 
 # print(name,age,sal)
@@ -13,9 +13,24 @@ name,age,sal="john",30,5000.0
 # print("Age is:",age)
 # print("salary is",sal)
 
-#########################OR #######################
+######################### OR #######################
 # print("Name is:%s  Age is:%d  Salary is:%g" %(name, age,sal))       #Name is:john  Age is:30  Salary is:5000
 
 
-#########################OR #######################
+######################### OR #######################
 print("Name is:{}  Age is:{}  Salary is:{}" .format(name,age,sal))      #Name is:john  Age is:30  Salary is:5000.0
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

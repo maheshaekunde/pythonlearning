@@ -1,7 +1,7 @@
 # creating string variables:
 s="welcome"
 s='welcome'
-s=str('welcom')
+s=str('welcome')
 s=str("welcome")
 
 # empty string
@@ -13,8 +13,4 @@ name=str()
 # immutable: can not change the value of variable.
 
 # string is mutable or immutable?
-#--> string is mutable.
-
-
-
-
+#--> string is immutable.

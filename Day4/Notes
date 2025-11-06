@@ -4,3 +4,7 @@ there are 4 types of collections
 2.Tuple
 3.Set
 4.Dictionary
+
+# list: it is collection which is ordered(in sequence) and changeable(mutable).
+# in python list are written with square bracket [ ]
+# List is mutable.

@@ -1,4 +1,4 @@
-# Keyword are predefine module or packages
+# Keyword are predefine in module or packages
 
 import keyword
 print(keyword.kwlist)

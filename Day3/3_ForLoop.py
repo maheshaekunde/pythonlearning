@@ -1,4 +1,4 @@
-# for loop: it is looping statement into control statemensts.
+# for loop: it is looping a statement into control statements.
 # loops are used to repeat a block of code.
 
 # 1. Print 1 to 10 numbers using for loop

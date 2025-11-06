@@ -1,4 +1,4 @@
-# calling both same function from animal and bird module.
+# calling both same functions from animal and bird module.
 
 # approach 1:
 # import c_animal

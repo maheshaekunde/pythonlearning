@@ -1,6 +1,6 @@
 # 1) Conditional statements: if    if,else    elif
 
-# ex:  print a person is eligible for vote or not
+# ex:  print a person is eligible for a vote or not
 
 # Ex1:
 # age should greater equal to 18
@@ -27,10 +27,12 @@
 #     print("Not one")
 
 # Ex 4: find a number is even or odd  (num%2=0 then even   or num%2=1 then odd)
-# num=10      # for even number
+# num= int(input("Enter number:-"))
 #
-# if num%2==0:
-#     print("even")
+# if num%2==0 and num != 0:
+#     print('Even')
+# elif num == 0:
+#     print("Natural number")
 # else:
 #     print("odd")
 #
@@ -80,9 +82,9 @@
 #     print("Holiday")
 
 
-# Check the given number is positive or nagetive:
+# Check the given number is positive or negative:
 '''
-num=float(input("Enter positive of negative number:"))
+num=float(input("Enter positive or negative number:"))
 
 if num>=0:
     if num==0:
@@ -102,17 +104,21 @@ else:
 # else:
 #     print("b is greatest")
 
+
+
 # Check the largest of 3 numbers
-# a=int(input("Enter a:"))
-# b=int(input("Enter b:"))
-# c=int(input("Enter c:"))
+# num1=int(input("enter first no:"))
+# num2=int(input("enter second no:"))
+# num3=int(input("enter third no:"))
 #
-# if a>b:
-#     print("a is greated")
-# elif b>c:
-#     print("b is greatest")
+# if num1>num2 and num1>num3:
+#     print("First no is greatest")
+# elif num2>num3 and num2>num1:
+#     print("Second no is greatest")
+# elif num1==num2==num3:
+#     print("All the equal no")
 # else:
-#     print("c is greatest")
+#     print("Third no is greatest")
 
 
 
@@ -137,14 +143,13 @@ else:
 #     print("No weekname")
 
 
-#For Example: You have written an exam for a total score of 100 and if your score is above or equal to 60 then you will be considered as PASS in the exam.
+#For Example: You have written an exam for a total score of 120 and if your score is above or equal to 60 then you will be considered as PASS in the exam.
 
-# marks=int(input("Enter Your Marks:"))
-#
-# if marks>= 60:
-#     print("You are pass!!")
+# mark=int(input("Enter your marks:"))
+# if mark>=60:
+#     print("Your percent is:",mark/120*100,"Pass")
 # else:
-#     print("You are failed!!")
+#     print("Your percent is:",mark/120*100,"Fail")
 
 def myfun():
     a = 10

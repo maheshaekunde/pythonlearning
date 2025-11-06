@@ -1,6 +1,6 @@
-# SLicing oparator:
-# strating index is 0
-# ending index is from back and is -1
+# Slicing operator:
+# starting index is 0
+# ending indexes are from back and is -1
 
 # exp1:
 # str="welcome"
@@ -9,6 +9,8 @@
 # print(str[2:])      #lcome
 # print(str[1:-1])       #elcom   last 1 char removed
 # print(str[1:-2])        #elco       last 2 char removed
+# print(str[2:5:-2])    #this will reflect nothing because indexing starts from 2 but when it starts to step then due to
+                        #negative value it will move in reverse and 5 index will never get.
 
 # EX 2:  max(), min(), len() functions of the string
 # print(max("welcome"))   #w
@@ -16,7 +18,7 @@
 # print(len("welcome"))   #7
 
 
-# EX 3: in, not in operators:(it will return True or False)
+# EX 3: in, not in operators: (it will return True or False)
 # s="welcome"
 # print("come" in s)      #True
 #
@@ -24,7 +26,7 @@
 #
 # print("hi" not in s)        #True
 
-# EX 4: string comparision:
+# EX 4: string comparison:
 # print("tim"=="tie")   # false
 # print("free" != "freedom")     #True
 # print("arrow" > "aron")     #True compaire no. of alphabate
@@ -90,7 +92,7 @@
 
 # EX 8: Reverse a string
 # method1:
-s="welcome"
+# s="welcome"
 # rev_s=""
 #
 # for i in s:
@@ -99,5 +101,10 @@ s="welcome"
 
 
 # method 2:
-rev_str=s[::-1]
-print(rev_str)      #emoclew
+# rev_str=s[::-1]
+# print(rev_str)      #emoclew
+
+
+s="welcome"
+rev = s[::-1]
+print(rev)

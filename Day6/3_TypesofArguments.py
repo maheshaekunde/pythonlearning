@@ -24,7 +24,6 @@
 #
 # func(i=20)      #20 10
 
-
 # ex 4: keyword arguments
 # def greeting(name,mssg):
 #     print(mssg+" "+name)

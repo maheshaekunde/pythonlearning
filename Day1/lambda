@@ -1,0 +1,98 @@
+
+### **What is a Lambda Function?**
+A **lambda function** is a small, anonymous (nameless) function that can take inputs and return a value.
+It’s written in **one line** using the `lambda` keyword.
+It’s useful for short, simple tasks where you don’t need a full function.
+
+---
+
+### **Simple Example**
+```python
+# Regular function
+def add(a, b):
+    return a + b
+
+# Lambda function (same as above)
+add_lambda = lambda a, b: a + b
+
+print(add_lambda(2, 3))  # Output: 5
+```
+
+---
+
+### **How It Works**
+- **Syntax**: `lambda arguments: expression`
+- It **does not use `def`** or a name.
+- It **returns the result of the expression** automatically.
+
+---
+
+### **Why Use Lambda?**
+Lambda functions are handy when you need a **small, throwaway function** for a short task.
+They are often used with functions like `map()`, `filter()`, or `sorted()`.
+
+---
+
+### **Example with `map()`**
+```python
+# Square numbers in a list
+numbers = [1, 2, 3, 4]
+squared = list(map(lambda x: x ** 2, numbers))
+print(squared)  # Output: [1, 4, 9, 16]
+```
+
+---
+
+### **Example with `filter()`**
+```python
+# Filter even numbers
+numbers = [1, 2, 3, 4, 5]
+even = list(filter(lambda x: x % 2 == 0, numbers))
+print(even)  # Output: [2, 4]
+```
+
+---
+
+### **Example with `sorted()`**
+```python
+# Sort a list of tuples by the second value
+people = [("Alice", 25), ("Bob", 20), ("Charlie", 30)]
+sorted_people = sorted(people, key=lambda x: x[1])
+print(sorted_people)  # Output: [('Bob', 20), ('Alice', 25), ('Charlie', 30)]
+```
+
+---
+
+### **Key Points**
+1. **Anonymous**: No name (but can be assigned to a variable).
+2. **Single Expression**: Can only do one thing (no `print`, `if`, or multiple lines).
+3. **Use Case**: Best for short, simple tasks where a full function is overkill.
+
+---
+
+### **Lambda vs Regular Function**
+| Feature                | Lambda Function                          | Regular Function (`def`)              |
+|------------------------|--------------------------------------------|----------------------------------------|
+| Name                 | No name (anonymous)                        | Has a name                             |
+| Syntax               | `lambda args: expression`                  | `def name(args): ...`                  |
+| Use Case             | Short, simple tasks                        | Complex or reusable tasks              |
+| Multiple Lines       | ❌ Not allowed                             | ✅ Allowed                             |
+
+---
+
+### **When to Use Lambda?**
+- For **one-time use** in functions like `map()`, `filter()`, or `sorted()`.
+- For **simple logic** that fits in one line.
+
+---
+
+### **Limitations**
+- Cannot have multiple lines or complex logic.
+- Cannot include `print`, `if`, or loops directly (but can use conditionals in expressions).
+
+---
+
+### **Summary**
+Lambda functions are like **tiny, nameless helpers** for quick tasks.
+Use them when you need a simple function without writing a full `def` block.
+They’re perfect for working with lists, sorting, or filtering data! 😊
