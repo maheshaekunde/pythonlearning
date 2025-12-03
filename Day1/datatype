@@ -1,6 +1,7 @@
 ### **Data Types in Python**
-Python is a **dynamically typed** language, meaning you don’t need to declare the data type of a variable explicitly. Python automatically assigns the type based on the value. Here are the **built-in data types** in Python:
-
+Python is a **dynamically typed** language, meaning you don’t need to declare the data type of a variable
+explicitly. Python automatically assigns the type based on the value.
+Here are the **built-in data types** in Python:
 ---
 
 ### **1. Numeric Types**
@@ -145,4 +146,3 @@ print(type(nothing))  # <class 'NoneType'>
 | `set`     | `unique = {1, 2}`    | ✅       |
 | `bool`    | `valid = True`       | ❌       |
 
-Let me know if you need further clarification! 😊

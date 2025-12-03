@@ -10,8 +10,8 @@ why python is interpreted: Python is an interpreted language, which means the so
 # Variables
 # 1. A variable is nothing but a reserved memory location to store values
 # 2. Variables are used to store the data
-# 3. memory allocated when the values are stored in variables
-# 4. every variable must have some type
+# 3. Memory allocated when the values are stored in variables
+# 4. Every variable must have some type
 
 type of variables:
 Certainly, here are the types of variables in Python in a single line:

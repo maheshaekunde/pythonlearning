@@ -4,7 +4,7 @@
 # You can pass data, known as parameters, into a function.
 # A function can return data as a result.
 
-# def(defination) -to define a user define function
+# def(defination) - to define a user define function
 
 # ex 1:
 # def myfun():

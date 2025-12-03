@@ -6,6 +6,7 @@
 # tuple::: ()
 # tuple is immutable.(Change, Append, Insert, remove is not possible)
 
+# -----------------------------------------------------------------------------------------------------------------------
 # 2)
 # A = 1,2,3,4
 # a,b,c,d = A
@@ -13,12 +14,14 @@
 # print(d)        #4
 # This type of assignment is called ‘Tuple Unpacking’.
 
+# -----------------------------------------------------------------------------------------------------------------------
 #3) Swap these two Variables without using the third temporary variable?
 # a = 10
 # b = 20
 # a,b=b,a
 # print(a,b)      #20 10  This kind of assignment is called a parallel assignment.
 
+# -----------------------------------------------------------------------------------------------------------------------
 #4) What is the output? print b
 # a = 10
 # b = a
@@ -26,11 +29,13 @@
 #
 # print(b)    #10
 
+# -----------------------------------------------------------------------------------------------------------------------
 #6) How do you find the type and identification number of an object in Python?
 # a="python"
 # print(type(a))      #<class 'str'>
 # print(id(a))        #2033191440368
 
+# -----------------------------------------------------------------------------------------------------------------------
 # 7) What is the Value of c?
 # a = 0101
 # b = 2
@@ -40,8 +45,7 @@
 # In Python2, any number with leading 0 is interpreted as an octal number. So, variable a points to 65(Equalent in Decimal)
 # then the variable c will be pointing to the value 67 i.e 65+2. In Python3, a=0101 (Doesn’t support syntax)
 
-
-
+# -----------------------------------------------------------------------------------------------------------------------
 # 11) How do you check whether the two variables are pointing to the same object in Python?
 # In Python, we have an operation called ‘is’ operator, which returns true if the two variables are pointing to the same object.
 # a="python"
@@ -52,7 +56,7 @@
 # print(id(a))    #2087144542192
 # print(id(b))    #2087144542192
 
-
+# -----------------------------------------------------------------------------------------------------------------------
 # 12) What is for-else and while-else in Python?
 # Python provides an interesting way of handling loops by providing a function to write else block in case
 # the loop is not satisfying the condition.
@@ -70,17 +74,19 @@
 #     print("in else block")
 # print()
 
+# -----------------------------------------------------------------------------------------------------------------------
 # 13) How do you programmatically know the version of Python you are using?
 # import sys
 # print(sys.version)  #3.11.3 (tags/v3.11.3:f3909b8, Apr  4 2023, 23:49:59) [MSC v.1934 64 bit (AMD64)]
 
-
+# -----------------------------------------------------------------------------------------------------------------------
 # 15) How do you dispose a variable in Python?
 # x="mahesh"
 #
 # del x
 # print(x)
 
+# -----------------------------------------------------------------------------------------------------------------------
 # 16) What is the difference between range() and xrange() functions in Python?
 # range() and xrange() are two functions that could be used to iterate a certain number
 # ...  of times in for loops in Python.
@@ -90,7 +96,7 @@
 # for i in range(1,1001):
 #     print(i)
 
-
+# -----------------------------------------------------------------------------------------------------------------------
 # 17) What are the ideal naming conventions in Python?
 '''
 All variables and functions follow lowercase and underscore naming convention.
@@ -103,24 +109,28 @@ Example: UserNames
 '''
 import string
 
+# -----------------------------------------------------------------------------------------------------------------------
 # 18) What happens in the background when you run a Python file?
 '''
 When we run a .py file, it undergoes two phases. In the first phase it checks the syntax
 in the second phase it compiles to bytecode (.pyc file is generated) using Python virtual machine, 
 loads the bytecode into memory and runs.'''
 
-
+# -----------------------------------------------------------------------------------------------------------------------
 # 19) What is a module in Python?
 # A module is a .py file in Python in which variables, functions, and classes can be defined.
 # It can also have a runnable code.
 
+# -----------------------------------------------------------------------------------------------------------------------
 # 20) How do you include a module in your Python file?
 '''The keyword “import” is used to import a module into the current file.
 Example: import sys #here sys is a predefined Python module'''
 
+# -----------------------------------------------------------------------------------------------------------------------
 # 21) How do you reload a Python module?
 # There is a function called reload() in Python, which takes module name as an argument and reloads the module.
 
+# -----------------------------------------------------------------------------------------------------------------------
 # 22) What is List in Python?
 '''The List is one of the built-in data structures in Python. 
 Lists are used to store an ordered collection of items, which can be of different type.
@@ -132,7 +142,7 @@ B = [‘a’,’b’,’c’]
 C = [1,’a’,’2’,’b’] 
 List in Python is sequence type as it stores ordered collection of objects/items. 
 In Python String and tuple are also sequence types.'''
-
+# -----------------------------------------------------------------------------------------------------------------------
 # 23) When do you choose a list over a tuple?
 '''When there is an immutable, ordered list of elements, we choose tuple. 
 Because we cannot add/remove an element from the tuple. 
@@ -140,6 +150,7 @@ On the other hand, we can add elements to a list using append() or extend() or i
 and delete elements from a list using remove() or pop(). Simple tuples are immutable, and lists are not. 
 Based on these properties one can decide what to choose in their programming context.'''
 
+# -----------------------------------------------------------------------------------------------------------------------
 # 24) How do you get the last value in a list or a tuple?
 # a = [1,2,3,4] #List
 # print(a[-1])      #by indexing
@@ -147,6 +158,7 @@ Based on these properties one can decide what to choose in their programming con
 # b=(1,2,3,4) #tuple
 # print(b[-1])
 
+# -----------------------------------------------------------------------------------------------------------------------
 # 25) What is Index Out Of Range Error?
 '''
 When the value passed to the index operator is greater than the actual size of the tuple or list,
@@ -158,6 +170,7 @@ Index Out of Range error is thrown by Python.'''
 # tpl=(40,50,60,70)
 # print(tpl[5])   #IndexError: tuple index out of range
 
+# ------------------------------------------------------------------------------------------------------------------------
 # 26) What is slice notation in Python to access elements in an iterator?
 '''In Python, to access more than one element from a list or a tuple we can use ‘:’ operator. 
 Here is the syntax. Say ‘a’ is list 
@@ -177,6 +190,7 @@ a[startindex:EndIndex:Step]'''
 # #reverse
 # print(tpl[::-1])        #(20, 19, 18, 17, 16, 15, 14, 13, 12, 11)
 
+# ------------------------------------------------------------------------------------------------------------------------
 # 27) How do you convert a list of integers to a comma separated string?
 # a = [1,2,3,4,5,6,7,8]
 #
@@ -189,6 +203,7 @@ a[startindex:EndIndex:Step]'''
 # num='.'.join(str(i) for i in a)
 # print(num)      #1.2.3.4.5.6.7.8
 
+# -----------------------------------------------------------------------------------------------------------------------
 # 28) What is the difference between Python append () and extend () functions?
 '''The extend() function takes an iterable (list or tuple or set) and 
 adds 'each element' of the iterable to the list. 
@@ -200,9 +215,9 @@ Whereas append() takes a value and adds to the list as a 'single' object.'''
 # # print(a)        #[1, 2, 3, 4, [5, 6, 7, 8]]        [5,6,7,8] considered as single object.
 #
 # a.extend(b)
-# print(a)        #[1, 2, 3, 4, 5, 6, 7, 8]  adding single single element.
+# print(a)        #[1, 2, 3, 4, 5, 6, 7, 8]  adding single element.
 
-
+# -----------------------------------------------------------------------------------------------------------------------
 # 29) Tell me about a few string operations in Python?
 '''
 name = "John" # a string 
@@ -284,18 +299,19 @@ name2 = str("newstring") # string object containing 'newstring'''
 # print(s.swapcase())     #sTRING IN python
 # print(s.replace("in","on")) #Strong on PYTHON
 
+# -----------------------------------------------------------------------------------------------------------------------
 # 30) How do you create a list, which is a reverse version on another list in Python?
 #Python provides a function called reversed(), which will return a reversed iterator.
 # Then, one can use a list constructor over it to get a list.
 # we can not reverse tuple
 # a=[10,20,30,40,50]
-# b=a.reverse()
+# a.reverse()
 # print(a)    #[50, 40, 30, 20, 10]
 
 # b = ["a","b","c","d","e"]
 # b.reverse()
 # print(b)
-
+# ------------------------------------------------------------------------------------------------------------------------
 # 31) What is a dictionary in Python?
 '''In Python, dictionaries are kind of hash or maps in another language. Dictionary consists of a key and a value. 
 Keys are unique, and values are accessed using keys. Here are a few examples of creating and accessing dictionaries.'''
@@ -321,7 +337,7 @@ Keys are unique, and values are accessed using keys. Here are a few examples of 
 # del a['phone']
 # print(a)
 
-# ------------------------------------------------------------------------------------------
+# -----------------------------------------------------------------------------------------------------------------------
 # 32) How do you merge one dictionary with the other?
 ''' we can use update() to merge one dictionary to another dictionary'''
 # a={'fistname':'john'}
@@ -334,7 +350,7 @@ Keys are unique, and values are accessed using keys. Here are a few examples of 
 # x.update(y)
 # print(x)    #{'city': 'pune', 'state': 'Mh'}
 
-# ------------------------------------------------------------------------------------------
+# -----------------------------------------------------------------------------------------------------------------------
 # 33) How to walk through a list in a sorted order without sorting the actual list?
 # in python we have sort() which sort the list, without sorting or changing actual list.
 # a=[500,400,100,600,200,300]
@@ -342,12 +358,16 @@ Keys are unique, and values are accessed using keys. Here are a few examples of 
 # a.sort()
 # print(a)    #[100, 200, 300, 400, 500, 600] with sort
 
-# -----------------------------------------------------------------------------------------
+# If it string
+# name = "mahesh"
+# print(sorted(name))  #['a', 'e', 'h', 'h', 'm', 's']
+
+# -----------------------------------------------------------------------------------------------------------------------
 # 34) names = [‘john’, ‘fan’, ‘sam’, ‘megha’, ‘popoye’, ’tom’, ‘jane’, ‘james’,’tony’]
 # Write one line of code to get a list of names that start with character ‘j’?
 # names = ['john','fan', 'sam', 'megha', 'popoye', 'tom', 'jane', 'james','tony']
 #
-#names = ["john", "fan", "sam", "megha", "popoye", "tom", "jane", "james","tony"]
+# names = ["john", "fan", "sam", "megha", "popoye", "tom", "jane", "james","tony"]
 
 # by List comprehension
 # jname=[i for i in names if i[0]=="j"]
@@ -366,7 +386,7 @@ Keys are unique, and values are accessed using keys. Here are a few examples of 
 #
 # print(lis)
 
-# ---------------------------------------------------------------------------------
+# -----------------------------------------------------------------------------------------------------------------------
 # 35) What is a set?
 # set it unordered collection of unique objects, {}
 
@@ -376,13 +396,14 @@ Keys are unique, and values are accessed using keys. Here are a few examples of 
 # set={10,20,30,30,40,40}
 # print(set)  #{40, 10, 20, 30}  reflect only unique values
 
-# --------------------------------------------------------------------------
+# -----------------------------------------------------------------------------------------------------------------------
 # 36) a = “this is a sample string with many characters”
 # Write a Python code to find how many different characters are present in this string?
 # a="this is a sample string with many characters"
 # print(len(a))       #44 all character
 # print(len(set(a)))  #16 unique character
 
+# -----------------------------------------------------------------------------------------------------------------------
 # 37) Name some standard Python errors you know?
 '''
 TypeError: Occurs when the expected type doesn’t match with the given type of a variable. 
@@ -392,7 +413,7 @@ IOError: When trying to access a file that does not exist.
 IndexError: Accessing an invalid index of a sequence will throw an IndexError. 
 KeyError: When an invalid key is used to access a value in the dictionary.
 '''
-
+# -----------------------------------------------------------------------------------------------------------------------
 # 38) How Python supports encapsulation with respect to functions?
 '''
 Python supports inner functions. 
@@ -400,6 +421,7 @@ A function defined inside a function is called an inner function, whose behavior
 This is how Python supports encapsulation with respect to functions.
 '''
 
+# -----------------------------------------------------------------------------------------------------------------------
 # 39) What are the built-in type does python provide?
 '''
 There are mutable and Immutable types of Pythons built in types. 
@@ -412,17 +434,18 @@ Strings
 Numbers
 '''
 
-
+# -----------------------------------------------------------------------------------------------------------------------
 # 40) What is module and package in Python?
 '''In Python, module is the way to structure program. 
 Each Python program file is a module, which imports other modules like objects and attributes.
 The folder of Python program is a package of modules. A package can have modules or subfolders
 '''
-
+# -----------------------------------------------------------------------------------------------------------------------
 # 41) Explain how can you generate random numbers in Python?
 # import random
 # print(random.random())  #only genarates number between 0 and 1 like 0.2,0.1, 0.5 etc.
 
+# -----------------------------------------------------------------------------------------------------------------------
 # 43) How to connect to the Microsoft Excel and read write data in to excel using python script?
 # import openpyxl
 #
@@ -443,11 +466,13 @@ The folder of Python program is a package of modules. A package can have modules
 #         print(sheet.cell(row=r,column=c).value)
 #     print()
 
+# -----------------------------------------------------------------------------------------------------------------------
 # 44) What is the difference between list and tuples?
 '''
 list- list is mutable,list is slower than tuple,[]
 tuple-tuple is immutable, is faster than list,()'''
 
+# -----------------------------------------------------------------------------------------------------------------------
 # 45). Explain Inheritance in Python with an example.
 '''Inheritance allows one class to gain all members(attribute and methods) from other class.
 Inheritance provide code reuseability, make it easier to create and maintain the application.
@@ -458,26 +483,32 @@ the class which inherited is called as derived class or child class.
 3. Hierarchical Inheritance:- from one super class or parent class we can inherit multiple derived or child class.
 4. Multiple Inheritance:- a derived class or child class is inherited from the multiple parent class or super class.
 '''
-
+# -----------------------------------------------------------------------------------------------------------------------
 # 46). How can you randomize the items of a list in place in Python?
 # from random import shuffle
 # x=["mango","apple","pineapple","kiwi","cherry"]
 # shuffle(x)
 # print(x)    #['pineapple', 'kiwi', 'mango', 'apple', 'cherry']
 
-# -------------------------------------------------------------------------
+# how to Generate random number?
+# import random
+# num = random.randint(1, 100)
+# print(num)
+
+# -----------------------------------------------------------------------------------------------------------------------
 # 47). Write a sorting algorithm for a numerical dataset in Python.
 # list = ["1", "4", "0", "6", "9"]
 # a=[int(i) for i in list]
 # a.sort()
 # print(a)
 
-# --------------------------------------------------------------
+# -----------------------------------------------------------------------------------------------------------------------
 # 48) How to print current date & time?
 # # TO IMPORT DATE AND TIME,  time module is available.
 # import time
 # print(time.asctime())   #Wed Jul 26 22:36:29 2023
-# --------------------------------------------------------------------------
+
+# -----------------------------------------------------------------------------------------------------------------------
 # 49) how to check prime number
 # the number which divide by 1 and itself number, means maximum 2 factor for prime no.
 # no should be greater than 1
@@ -489,10 +520,10 @@ the class which inherited is called as derived class or child class.
 #         if num%i == 0:
 #             count=count+1
 #     if count == 2:
-#         print("number is prime")
+#         print(f"number {num} is prime")
 #     else:
-#         print("number is not prime")
-#-------------------------------------------------------------------------------------
+#         print(f"number {num} is not prime")
+# -----------------------------------------------------------------------------------------------------------------------
 # 50) 1. NAINA 2.REENE find out common letter
 # def common_letter():
 #     str1=input("enter first string:-")
@@ -502,7 +533,8 @@ the class which inherited is called as derived class or child class.
 #     print(s1 & s2)
 #
 # common_letter()
-#---------------------------------------------------------------------------------------------
+
+#-------------------------------------------------------------------------------------------------------------------------
 # 51) WAP to count the frequency of words appearing in a string.
 # sheena loves eating apple and mango. her sister also loves eating apple and mango.
 # def freq_words():
@@ -516,8 +548,9 @@ the class which inherited is called as derived class or child class.
 #         d[i]=d[i]+1
 #     print(d)
 #
-# freq_words()
-# ---------------------------------------------------------------------------------------
+# freq_words()      #{'sheena': 1, 'loves': 2, 'eating': 2, 'apple': 2, 'and': 2, 'mango.': 1, 'her': 1, 'sister': 1, 'also': 1, 'mango': 1}
+
+# -----------------------------------------------------------------------------------------------------------------------
 # 52) WAP to convert two lists into a dictionary.
 # list1=["Nina","Kimi","Sheena"]
 # list2=[85678,78698,98890]
@@ -539,7 +572,7 @@ the class which inherited is called as derived class or child class.
 #
 # dict_to_tuple()
 
-# ------------------------------------------------------------
+# -----------------------------------------------------------------------------------------------------------------------
 # 53) find missing number in a array[1,2,4,5,6,7]
 # a=[1,2,4,5,6,7]
 #
@@ -552,7 +585,7 @@ the class which inherited is called as derived class or child class.
 
 # missing_numbers()
 
-# ----------------------------------------------------------
+# -----------------------------------------------------------------------------------------------------------------------
 # 54) WAP to produce fibonacci number(0,1,1,2,3,5,8,13,21..)
 # n1=0
 # n2=1
@@ -565,7 +598,7 @@ the class which inherited is called as derived class or child class.
 #     print(sum)
 #     n1=n2
 #     n2=sum
-# ---------------------------------------------------
+# -----------------------------------------------------------------------------------------------------------------------
 # 55) WAP for sum of elements in array.
 # arr=[1,2,3,4,5,6,7]
 #
@@ -580,7 +613,7 @@ the class which inherited is called as derived class or child class.
 #     add = i + add
 # print(add)
 
-# ---------------------------------------------------------
+# -----------------------------------------------------------------------------------------------------------------------
 # 56)WAP to find max and min from array.
 # arr=[10,20,40,55,67,90]
 
@@ -603,7 +636,7 @@ the class which inherited is called as derived class or child class.
 #         min=arr[i]
 # print(min)  #10
 
-# --------------------------------------------------------------
+# -----------------------------------------------------------------------------------------------------------------------
 #57) WAP to find the length of list: by logic
 # mylist=[1,3,4,2,5,6,2,6,9]
 # count=0 #to count irretation
@@ -615,7 +648,7 @@ the class which inherited is called as derived class or child class.
 # ####or
 # print(len(mylist))  #9
 
-# ---------------------------------------------------------------
+# -----------------------------------------------------------------------------------------------------------------------
 # 58) WAP to swap first and last elements in list:
 # mylist=[1,3,4,2,5,6,2,6,9]
 # first=mylist[0]
@@ -631,13 +664,13 @@ the class which inherited is called as derived class or child class.
 # pack=(mylist[0],mylist[-1])     #this is packing  1,9
 # mylist[-1],mylist[0]=pack
 # print(mylist)   #[9, 3, 4, 2, 5, 6, 2, 6, 1]
-# ---------------------------------------------------------------
+# -----------------------------------------------------------------------------------------------------------------------
 ##59) swaping any position:
 # li=[1,2,3,4,5,6,7,8,9]      #swap 3 and 7
 #
 # li[2],li[-3]=li[-3],li[2]
 # print(li)
-# -----------------------------------------------------------------
+# -----------------------------------------------------------------------------------------------------------------------
 ## 60) delete string if accours 2nd time
 # mylist=["geeks","for","geeks"]
 # word="geeks"
@@ -651,7 +684,7 @@ the class which inherited is called as derived class or child class.
 #         if count==n:
 #             del mylist[i]
 # print(mylist)
-# --------------------------------------------------------------------
+# -----------------------------------------------------------------------------------------------------------------------
 # 61) how to search a element in list
 # mylist=[1,2,3,4,5,6,7,8,9]
 # ele=int(input("Enter the element:-"))
@@ -670,7 +703,7 @@ the class which inherited is called as derived class or child class.
 # else:
 #     print("element is not found")
 
-# ----------------------------------------------------------------------------
+# -----------------------------------------------------------------------------------------------------------------------
 ## 62) how to clear a list
 # mylist = [1, 2, 3, 4, 5, 6, 7, 8, 9]
 # mylist.clear()
@@ -684,7 +717,7 @@ the class which inherited is called as derived class or child class.
 # del mylist[2:5]
 # print(mylist)
 
-# ---------------------------------------------------------------------------
+# -----------------------------------------------------------------------------------------------------------------------
 ## 63) how to reverse a list
 # mylist = [1, 2, 3, 4, 5, 6, 7, 8, 9]
 # print(mylist[::-1]) #[9, 8, 7, 6, 5, 4, 3, 2, 1]
@@ -698,7 +731,7 @@ the class which inherited is called as derived class or child class.
 #     rev_list=str(i)+rev_list
 # print(rev_list)
 
-#---------------------------------------------------------------------------
+#------------------------------------------------------------------------------------------------------------------------
 # 64) Checking the email is correct or not?
 # email = input("Enter your Email: ")  #string@string.in
 # #1. condition: 1. min 6 character  2. first letter should be alphabet  3. email should contain only 1 @ symbol
@@ -731,7 +764,8 @@ the class which inherited is called as derived class or child class.
 #         print("Wrong email.. 2")
 # else:
 #     print("Wrong email.. 1")
-#--------------------------------------------------------------------------------------
+
+#------------------------------------------------------------------------------------------------------------------------
 # 65) a=[3,5,2]  b=[9,4,6] c=[12,9,4]
 # print = [()]
 # print = [(3,5,2),(9,4,6),(12,9,4)]
@@ -741,7 +775,7 @@ the class which inherited is called as derived class or child class.
 #
 # print(list(zip(a,b,c)))  #[(3, 9, 12), (5, 4, 9), (2, 6, 4)]
 
-# ----------------------------------------------------------------------------
+# -----------------------------------------------------------------------------------------------------------------------
 # 66) Find avg of numbers
 
 # nums = int(input("Enter how many numbers:"))
@@ -754,7 +788,7 @@ the class which inherited is called as derived class or child class.
 # avg = sum / nums
 # print(round(avg))
 
-# -------------------------------------------------------------------------
+# -----------------------------------------------------------------------------------------------------------------------
 # 67) # print sum of cubes of first 10 numbers
 # sum = 0
 # for i in range(1, 11):
@@ -763,7 +797,7 @@ the class which inherited is called as derived class or child class.
 #
 # print(sum)
 
-# -------------------------------------------------
+# -----------------------------------------------------------------------------------------------------------------------
 # 68) Find the Sum of Natural Numbers using the Python Program.
 # Natural numbers are the positive integers starting from 1
 
@@ -776,9 +810,10 @@ the class which inherited is called as derived class or child class.
 #     for i in range(1, inp+1):
 #         num = num + i
 #     print(num)
-# ------------------------------------------------------------------------
+# -----------------------------------------------------------------------------------------------------------------------
 # 69) Python Program to Check If the Number is Armstrong or Not?
-# If a number has 𝑛 n digits and the sum of each digit raised to the power 𝑛 n equals the number itself, then it’s called an Armstrong number.
+# If a number has 𝑛 n digits and the sum of each digit raised to the power 𝑛 n equals the number itself,
+# then it’s called an Armstrong number.
 # eg. 153, 370, 1634, 8208,54748, 92727,1741725, 4210818.
 # num = int(input("Enter your number::"))
 # lenght= len(str(num))
@@ -809,7 +844,7 @@ the class which inherited is called as derived class or child class.
 # else:
 #     print("Not armstrong")
 
-# -------------------------------------------------------------------------------
+# -----------------------------------------------------------------------------------------------------------------------
 # # 70) Python Program to Display Powers of 2 Using Anonymous Function.
 # iteration = int(input("enter their iteration::"))
 #
@@ -819,5 +854,4 @@ the class which inherited is called as derived class or child class.
 # for i in range(iteration+1):
 #     print(f"for 2 the power of {i} is {(result)[i]}")
 
-# -------------------------------------------------------------------------------
-# 71)
+# -----------------------------------------------------------------------------------------------------------------------

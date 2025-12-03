@@ -5,8 +5,8 @@ They are implemented using the `@` symbol and are a form of **syntactic sugar** 
 ---
 
 ### **1. What is a Decorator?**
-A decorator is a function that takes another function (or class) as an argument and returns a new function (or class)
-that usually extends or modifies the behavior of the original.
+A decorator is a function that takes another function (or class) as an argument and returns a new function
+(or class)that usually extends or modifies the behavior of the original.
 This allows you to "wrap" functionality around a function or class.
 
 ### **Key Takeaways**
